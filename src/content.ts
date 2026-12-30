@@ -9,7 +9,7 @@ type Site = {
 };
 
 export const site: Site = {
-  name: "Valdemar",
+  name: "VALDEMAR",
   event: "Launch night",
   date: "Thursday 22 October",
   year: 2026,
